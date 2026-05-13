@@ -1,0 +1,34 @@
+# Cholesky 项目统一配置文件
+# numeric_type 可选: int / float / double / long_double
+# 默认推荐使用 double
+numeric_type=double
+
+# 随机生成器参数
+random_seed=42
+diagonal_shift=2.0
+
+# 输出控制
+print_matrix=true
+print_factor=true
+print_expected_factor=true
+print_validation_details=true
+save_outputs=true
+output_dir=output
+print_precision=6
+
+# 校验与测试
+# validation_tolerance=0 表示按数据类型自动选择默认容差
+validation_tolerance=0
+benchmark_repeats=1
+
+# 整数矩阵生成范围
+int_offdiag_min=-2
+int_offdiag_max=2
+int_diag_min=2
+int_diag_max=5
+
+# 浮点矩阵生成范围
+float_offdiag_min=-1.0
+float_offdiag_max=1.0
+float_diag_min=1.5
+float_diag_max=3.5
